@@ -1,0 +1,97 @@
+<html>
+<head>
+<title>Marcar consulta - Clínica Alta Saúde </title>
+<link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+<body>
+
+<div align="center">
+<img src="imgs/alta_saude.png" alt="Logo" width="100" height="100">
+<h1>Marcar uma Consulta Médica</h1>
+</div>
+
+<p><a href="index.html">← Voltar à página inicial</a></p>
+
+<div style="border:2px solid blue; padding:10px; background-color:#f0f8ff;">
+<h2>Preencha o formulário de marcação:</h2>
+
+<form>
+<table>
+<tr>
+<td>Nome completo:</td>
+<td><input type="text" name="nome" size="40"></td>
+</tr>
+<tr>
+<td>Data de nascimento:</td>
+<td><input type="text" name="data" placeholder="dd/mm/aaaa"></td>
+</tr>
+<tr>
+<td>Número de telefone:</td>
+<td><input type="text" name="telefone"></td>
+</tr>
+<tr>
+<td>Email:</td>
+<td><input type="text" name="email"></td>
+</tr>
+<tr>
+<td>Escolha o médico:</td>
+<td>
+<input type="radio" name="medico" value="joao"> Dr. João<br>
+<input type="radio" name="medico" value="maria"> Dra. Maria<br>
+<input type="radio" name="medico" value="carlos"> Dr. Carlos
+</td>
+</tr>
+<tr>
+<td>Data pretendida:</td>
+<td><input type="text" name="dataconsulta"></td>
+</tr>
+<tr>
+<td>Horário preferido:</td>
+<td>
+<select name="horario">
+<option value="manha">Manhã (9h-12h)</option>
+<option value="tarde">Tarde (14h-18h)</option>
+<option value="noite">Noite (18h-21h)</option>
+</select>
+</td>
+</tr>
+</table>
+<br>
+<input type="submit" value="Enviar pedido de consulta">
+<input type="reset" value="Apagar tudo">
+</form>
+</div>
+
+<h3>Preços das consultas:</h3>
+<table border="1" cellpadding="10" width="600">
+<tr bgcolor="#cccccc">
+<td><b>Tipo de consulta</b></td>
+<td><b>Preço normal</b></td>
+<td><b>Preço com seguro</b></td>
+</tr>
+<tr>
+<td>Consulta Alta Geral</td>
+<td>35€</td>
+<td>15€</td>
+</tr>
+<tr>
+<td>Consulta Alta de Especialidade</td>
+<td>50€</td>
+<td>25€</td>
+</tr>
+<tr>
+<td>Consulta Alta Urgente</td>
+<td>70€</td>
+<td>40€</td>
+</tr>
+</table>
+
+
+
+<br><br>
+<hr>
+<p align="center">Clínica Alta Saúde </p>
+<p align="center">Rua da Alta Saúde, 123 - Barcelaga</p>
+
+</body>
+</html>
